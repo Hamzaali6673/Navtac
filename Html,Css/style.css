@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 30px;
+}
+
+.brand {
+  font-family: "Snell Roundhand";
+  font-weight: normal;
+  font-size: 60px;
+  text-align: center;
+}
+
+.header-h1 {
+  grid-area: header;
+}
+
+.navlinks {
+  grid-area: nav;
+}
+
+.story1 {
+  grid-area: story1;
+}
+
+.story2 {
+  grid-area: story2;
+}
+
+.story3 {
+  grid-area: story3;
+}
+
+.story4 {
+  grid-area: story4;
+}
+
+.story5 {
+  grid-area: story5;
+}
+
+.page {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "nav nav nav"
+    "story1 story2 story3"
+    "story4 story5 story5";
+}
+
+.article-title {
+  font-size: 30px;
+  text-align: center;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.article-img {
+  display: block;
+  margin: 0 auto;
+  max-height: 250px;
+}
+
+.story {
+  padding: 10px;
+  border-left: 3px solid black;
+  border-bottom: 3px solid black;
+}
+
+.story3, .story5 {
+  border-right: 3px solid black;
+}
+
+.navlinks {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  border: 3px solid black;
+  margin: 0;
+  padding: 30px;
+}
+
+.site-section {
+  color: black;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Futura";
+  color: #666;
+}
+
+.site-section:hover {
+  text-decoration: underline;
+}
